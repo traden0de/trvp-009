@@ -1,0 +1,16 @@
+.field {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+
+    font-size: 14px;
+}
+
+.field label {
+    font-weight: 540;
+}
+
+.field [role='alert'] {
+    font-size: 13px;
+    color: #bc2639;
+}

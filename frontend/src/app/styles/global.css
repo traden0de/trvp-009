@@ -1,0 +1,70 @@
+@import '@fontsource-variable/inter';
+
+:root {
+    --ink: #182033;
+    --soft: #67748b;
+    --line: #e4e8f0;
+    --blue: #405cf4;
+    --panel-pad: clamp(20px, 2.25vw, 32px);
+    font-family: 'Inter Variable', Arial, sans-serif;
+    font-synthesis: none;
+    color: var(--ink);
+    background: #f6f7fb;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+@layer reset {
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+    body,
+    h1,
+    h2,
+    h3,
+    p,
+    dl,
+    dd {
+        margin: 0;
+    }
+    a {
+        color: inherit;
+        text-decoration: none;
+    }
+    svg {
+        flex-shrink: 0;
+        display: block;
+    }
+    button,
+    input {
+        color: inherit;
+        font: inherit;
+    }
+    button {
+        border: 0;
+        padding: 0;
+        background: transparent;
+    }
+    button:not(:disabled),
+    [role='option'] {
+        cursor: pointer;
+    }
+    button:disabled {
+        opacity: 0.48;
+    }
+    :focus-visible {
+        outline: 2px solid #7289ff;
+        outline-offset: 2px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

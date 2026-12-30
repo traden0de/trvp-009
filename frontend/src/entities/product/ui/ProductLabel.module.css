@@ -1,0 +1,55 @@
+.product {
+    display: flex;
+    align-items: center;
+}
+.product {
+    gap: 14px;
+}
+.product strong {
+    display: block;
+    font-weight: 540;
+    line-height: 1.45;
+}
+.product small {
+    display: block;
+    margin-top: 4px;
+    color: var(--soft);
+    font-size: 12px;
+    font-weight: 420;
+}
+.thumb {
+    flex: 0 0 auto;
+    display: grid;
+    place-items: center;
+    color: #606d84;
+    width: 52px;
+    height: 49px;
+    background: #f3f5f9;
+    border-radius: 9px;
+}
+.thumb svg[viewBox='0 0 64 58'] {
+    width: 46px;
+    filter: drop-shadow(0 2px 1.3px #23305922);
+}
+
+@media (max-width: 1150px) {
+    .product {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 560px) {
+    .thumb {
+        width: 45px;
+        height: 44px;
+    }
+    .thumb svg[viewBox='0 0 64 58'] {
+        width: 40px;
+    }
+}
+
+@media (min-width: 781px) and (max-width: 930px) {
+    .product[data-order-item='true'] .thumb {
+        display: none;
+    }
+}

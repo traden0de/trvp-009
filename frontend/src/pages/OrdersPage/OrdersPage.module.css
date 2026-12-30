@@ -1,0 +1,63 @@
+.create {
+    padding-inline: 17px;
+    height: 42px;
+    box-shadow: 0 2px 3px #2545da1f;
+}
+.create svg {
+    width: 18px;
+    height: 18px;
+}
+.workspace {
+    display: grid;
+    grid-template-columns: minmax(345px, 34%) 1fr;
+    gap: 24px;
+    align-items: start;
+    padding-bottom: 40px;
+}
+.placeholder {
+    min-height: 365px;
+}
+
+@media (max-width: 1150px) {
+    .workspace {
+        gap: 18px;
+        grid-template-columns: minmax(320px, 35%) 1fr;
+    }
+}
+
+@media (max-width: 930px) {
+    .workspace {
+        grid-template-columns: minmax(290px, 36%) 1fr;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 780px) {
+    .workspace {
+        display: block;
+    }
+    .placeholder {
+        display: none;
+    }
+}
+
+@media (max-width: 560px) {
+    .create {
+        font-size: 13px;
+        padding-inline: 12px;
+        height: 38px;
+        gap: 5px;
+    }
+}
+
+@media (max-width: 780px) {
+    .workspace > article,
+    .open .workspace > section,
+    .open .title {
+        display: none;
+    }
+    .open .workspace > article {
+        display: block;
+        margin-top: 20px;
+    }
+}

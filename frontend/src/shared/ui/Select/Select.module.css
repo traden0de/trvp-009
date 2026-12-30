@@ -1,0 +1,70 @@
+.trigger,
+.option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 12px;
+
+    font-size: 14px;
+    text-align: left;
+}
+
+.trigger {
+    width: 100%;
+    min-width: 0;
+    height: 41px;
+
+    border: 1px solid #dce1ea;
+    border-radius: 8px;
+}
+
+.trigger[aria-invalid='true'] {
+    border-color: #cf3449;
+}
+
+.trigger > span {
+    overflow: hidden;
+
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.trigger[data-placeholder],
+.trigger svg {
+    color: var(--soft);
+}
+
+.content {
+    z-index: 60;
+
+    width: var(--radix-select-trigger-width);
+    max-height: min(340px, var(--radix-select-content-available-height));
+    padding: 4px;
+    overflow: hidden;
+
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+
+    box-shadow: 0 6px 25px #18203318;
+}
+
+.content[data-compact='true'] {
+    width: 190px;
+}
+
+.option {
+    overflow-wrap: anywhere;
+    border-radius: 6px;
+}
+
+.option[data-highlighted] {
+    color: #223fcb;
+    background: #f1f4ff;
+    outline: none;
+}
+
+.option[data-state='checked'] {
+    font-weight: 600;
+}

@@ -1,0 +1,200 @@
+.siteHeader {
+    background: white;
+    border-bottom: 1px solid var(--line);
+}
+.topbar,
+.brand,
+.date,
+.workingDay {
+    display: flex;
+    align-items: center;
+}
+.topbar {
+    height: 74px;
+    gap: clamp(32px, 5vw, 80px);
+}
+.brand {
+    font-size: 23px;
+    font-weight: 720;
+    letter-spacing: -0.8px;
+    gap: 10px;
+}
+.brand img {
+    width: 33px;
+    height: 36px;
+}
+.topbar .navigation {
+    height: 100%;
+    padding: 0;
+    gap: 22px;
+}
+.navigation a {
+    height: 100%;
+    font-size: 14px;
+    font-weight: 540;
+    padding: 0 6px;
+    gap: 9px;
+    color: #647086;
+    border: 0;
+    border-radius: 0;
+}
+.navigation a:hover,
+.navigation a[aria-current='page'] {
+    color: var(--blue);
+}
+.navigation a[aria-current='page']::after {
+    background: var(--blue);
+    height: 3px;
+    border-radius: 2px 2px 0 0;
+    bottom: -1px;
+}
+.navigation svg,
+.date svg {
+    width: 18px;
+    height: 18px;
+}
+.workingDay {
+    margin-left: auto;
+    gap: 21px;
+}
+.date {
+    font-size: 14px;
+    font-weight: 500;
+    gap: 9px;
+    white-space: nowrap;
+}
+.date svg {
+    color: var(--soft);
+}
+.nextDay {
+    height: 38px;
+    gap: 10px;
+    padding-inline: 14px;
+    font-size: 13px;
+}
+.nextDay svg {
+    color: var(--soft);
+}
+
+@media (max-width: 1150px) {
+    .topbar {
+        gap: 36px;
+    }
+    .workingDay {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 930px) {
+    .topbar {
+        gap: 25px;
+    }
+    .topbar .navigation {
+        gap: 10px;
+    }
+    .navigation a {
+        padding-inline: 4px;
+        gap: 5px;
+    }
+    .date {
+        font-size: 13px;
+        gap: 6px;
+    }
+    .workingDay {
+        gap: 12px;
+    }
+    .nextDay {
+        font-size: 12px;
+        padding-inline: 9px;
+        gap: 5px;
+    }
+}
+
+@media (max-width: 780px) {
+    .topbar {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        height: auto;
+        gap: 9px 16px;
+        padding-top: 16px;
+    }
+    .topbar .navigation {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        height: 45px;
+        gap: 30px;
+    }
+    .navigation a {
+        gap: 8px;
+    }
+}
+
+@media (max-width: 560px) {
+    .topbar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        padding: 14px 0;
+        justify-content: space-between;
+    }
+    .brand {
+        font-size: 19px;
+        gap: 6px;
+    }
+    .brand img {
+        width: 26px;
+        height: 28px;
+    }
+    .topbar .navigation {
+        height: 34px;
+        gap: 9px;
+    }
+    .navigation a {
+        font-size: 13px;
+        gap: 6px;
+    }
+    .navigation svg {
+        width: 16px;
+        height: 16px;
+    }
+    .workingDay {
+        width: 100%;
+        justify-content: space-between;
+        gap: 4px;
+        border-top: 1px solid var(--line);
+        padding-top: 13px;
+    }
+    .nextDay {
+        height: 34px;
+    }
+    .date {
+        font-size: 12px;
+    }
+    .date svg {
+        width: 15px;
+        height: 15px;
+    }
+}
+
+@media (max-width: 375px) {
+    .navigation svg,
+    .date svg,
+    .nextDay svg {
+        display: none;
+    }
+}
+
+.navigation,
+.navigation a {
+    display: flex;
+    align-items: center;
+}
+.navigation a {
+    position: relative;
+}
+.navigation a[aria-current='page']::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+}

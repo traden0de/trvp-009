@@ -1,0 +1,73 @@
+.inventoryTitle > div {
+    max-width: 345px;
+}
+.inventory {
+    margin-bottom: 48px;
+}
+.inventory th {
+    height: 48px;
+    border-top: 0;
+}
+.inventory td {
+    height: 72px;
+}
+.inventory tr:hover {
+    background: #fbfcff;
+}
+.inventory :is(th, td):not(:first-child) {
+    width: 18%;
+}
+.available {
+    color: #06845d;
+    font-weight: 600;
+}
+.unavailable {
+    color: #cf3449;
+}
+
+@media (max-width: 780px) {
+    .inventoryTitle {
+        flex-wrap: wrap;
+    }
+    .inventoryTitle > div {
+        flex-basis: 100%;
+        max-width: none;
+    }
+}
+
+@media (max-width: 560px) {
+    .inventory thead {
+        display: none;
+    }
+    .inventory tr {
+        border-top: 1px solid var(--line);
+        display: grid;
+        align-items: center;
+        padding: 14px 15px;
+        gap: 9px;
+    }
+    .inventory tr td:nth-child(n) {
+        padding: 0;
+        height: auto;
+        width: auto;
+        text-align: left;
+    }
+    .inventory tr {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 13px;
+    }
+    .inventory tr:first-child {
+        border: 0;
+    }
+    .inventory td:first-child {
+        grid-column: 1/-1;
+    }
+    .inventory [data-label]::before {
+        content: attr(data-label);
+        display: block;
+        color: var(--soft);
+        font-size: 12px;
+        margin-bottom: 3px;
+        font-weight: 400;
+    }
+}

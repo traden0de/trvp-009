@@ -1,0 +1,24 @@
+.report {
+    max-height: 48dvh;
+    overflow-y: auto;
+}
+.report :is(td, th) {
+    padding: 8px;
+    height: auto;
+    font-size: 12px;
+}
+.report th {
+    position: sticky;
+    top: 0;
+}
+
+@media (max-width: 560px) {
+    .report :is(td, th) {
+        padding: 6px;
+    }
+}
+
+.report tbody td:last-child {
+    color: #06845d;
+    font-weight: 600;
+}

@@ -1,0 +1,31 @@
+.toast {
+    display: flex;
+    align-items: center;
+}
+.toast {
+    z-index: 20;
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 14px;
+    gap: 10px;
+    background: #1b2539;
+    box-shadow: 0 5px 25px #19284329;
+    border-radius: 12px;
+    padding: 14px 18px;
+    width: max-content;
+    max-width: 94%;
+}
+.toast svg {
+    height: 18px;
+    width: 18px;
+}
+.toast > svg {
+    color: #69e4b7;
+}
+.toast button {
+    margin-left: 12px;
+    opacity: 0.8;
+}
